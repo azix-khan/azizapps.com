@@ -27,26 +27,6 @@ Now building [Faida](https://faida.azizapps.com) · **Open to new roles**
 
 Coming soon on the App Store and Google Play.
 
-## Case studies
-
-Two systems I built end to end, and how they connect: Safar needed phone OTP login, so instead of paying per message I built SMS Gateway, and Safar now sends its OTPs through it.
-
-| | |
-|---|---|
-| [**Safar**](https://azizapps.com/work/safar) | A ride-hailing app for Peshawar, with rider and driver apps from one Flutter codebase, a Bun + Express API on PostgreSQL, WebRTC calling and a React admin panel. Built end to end in 3 months. |
-| [**SMS Gateway**](https://azizapps.com/work/sms-gateway) | Self-hosted SMS infrastructure that sends OTPs and transactional messages from a real SIM: an Android sender app, a Bun + Express + PostgreSQL API and a Next.js dashboard. |
-
-## Live on the stores
-
-| App | What it is | Links |
-|---|---|---|
-| **Safar** | Ride-hailing for Peshawar | [safarapp.pk](https://safarapp.pk) · [Google Play](https://play.google.com/store/apps/details?id=com.tritech.safar) · [App Store](https://apps.apple.com/pk/app/safar-safar-made-simple/id6819607670) |
-| **Maintenance App** | Home-maintenance requests: customers post a job, technicians quote and do the work | [Google Play](https://play.google.com/store/apps/details?id=com.tritech.techconnect) · [App Store](https://apps.apple.com/sa/app/id6786231688) |
-| **ChiroSimple** | Practice management for chiropractors | [Google Play](https://play.google.com/store/apps/details?id=com.applicationid.chirosimple) · [App Store](https://apps.apple.com/us/app/chirosimple/id6447552533) |
-| **Tax Corp** | App for TaxCorp Australia, an online tax agent | [Google Play](https://play.google.com/store/apps/details?id=com.taxcorps) · [App Store](https://apps.apple.com/au/app/taxcorp-australia/id6471902666) |
-
-All 12 production apps, plus my early open-source projects, are on the [Work page](https://azizapps.com/work).
-
 ## What I work with
 
 | | |
@@ -56,27 +36,6 @@ All 12 production apps, plus my early open-source projects, are on the [Work pag
 | **Web** | Next.js and React admin panels and dashboards |
 | **Integrations** | Stripe, Google Play billing, WebRTC, Google Maps, push notifications, real-time chat |
 | **Delivery** | App Store and Play Store releases, QA (manual and automated), CI/CD |
-
-## Experience
-
-| Role | Company | Dates |
-|---|---|---|
-| Flutter Developer | TriTech Solutions | Sep 2025 – Nov 2026 |
-| Flutter Engineer | Autop Pty Ltd | Jan 2025 – Feb 2025 |
-| Freelance Flutter Developer | Freelance | Dec 2023 – Present |
-| Flutter Intern | Extendztech LLC | Sep 2023 – Dec 2023 |
-
-Full timeline on the [Experience page](https://azizapps.com/experience). Software Engineering, City University of Science and IT (2025).
-
-## A look at the site
-
-| Case study | Work |
-|---|---|
-| ![Safar case study](screenshots/case-study-desktop.png) | ![Work page](screenshots/work-desktop.png) |
-
-| About | Mobile |
-|---|---|
-| ![About page](screenshots/about-desktop.png) | <img src="screenshots/home-mobile.png" width="48%" alt="Home on mobile"> <img src="screenshots/experience-mobile.png" width="48%" alt="Experience on mobile"> |
 
 ## Contact
 
