@@ -4,6 +4,7 @@
 
 **The personal site of Aziz Ur Rahman, a mobile & full-stack product engineer.**
 I build Flutter apps and the backends, dashboards and infrastructure behind them.
+Now building [Faida](https://faida.azizapps.com) and open to new roles.
 
 [**Visit azizapps.com →**](https://azizapps.com) &nbsp;·&nbsp;
 [Case study: Safar](https://azizapps.com/work/safar) &nbsp;·&nbsp;
@@ -30,11 +31,13 @@ azizapps.com is where recruiters, engineering managers, clients and AI tools can
 
 | Page | |
 |---|---|
-| [Home](https://azizapps.com) | Who I am, apps live on the stores, case studies, stack, experience |
+| [Home](https://azizapps.com) | Who I am, what I'm building now (Faida), apps live on the stores, case studies, stack, experience |
 | [Work](https://azizapps.com/work) | 12 production apps, filterable by company, plus my early open-source projects |
 | [Safar](https://azizapps.com/work/safar) | Case study: a ride-hailing app for Peshawar, with rider and driver apps, an API, an admin panel and in-app calls |
 | [SMS Gateway](https://azizapps.com/work/sms-gateway) | Case study: self-hosted OTP delivery from Android phones, which powers Safar's login |
-| [About](https://azizapps.com/about) · [Experience](https://azizapps.com/experience) · [Now](https://azizapps.com/now) · [Contact](https://azizapps.com/contact) | Bio and FAQ, timeline, current focus, ways to reach me |
+| [About](https://azizapps.com/about) · [Experience](https://azizapps.com/experience) | Bio, how I work, toolbox, FAQ, and a timeline of every role |
+| [Now](https://azizapps.com/now) | What I'm focused on: building Faida, a real-time local deals app for Peshawar (coming soon on the App Store and Google Play) |
+| [Contact](https://azizapps.com/contact) | Email, WhatsApp, LinkedIn and a contact form |
 
 ## Screenshots
 
@@ -53,6 +56,7 @@ azizapps.com is where recruiters, engineering managers, clients and AI tools can
 - **Its own design system**, written as CSS Modules with design tokens. There's no UI framework; fonts are self-hosted and subset to about 8 KB per weight.
 - **A build-time image pipeline** turns the source PNGs into responsive WebP files with explicit sizes, so there's no layout shift.
 - **Share images** (1200×630, one per page) are rendered at build time.
+- **A working contact form** without a server of my own: a Cloudflare Pages Function receives the message and sends it on by email through Resend.
 
 ```
 typed content ──► pages (static HTML)
@@ -71,7 +75,7 @@ typed content ──► pages (static HTML)
 
 ## Performance
 
-Lighthouse, run on the production build:
+Lighthouse, run on the production build (November 2026):
 
 | | Performance | Accessibility | Best practices | SEO |
 |---|:-:|:-:|:-:|:-:|
@@ -83,7 +87,7 @@ Lighthouse, run on the production build:
 Every push to `main` in the private repository runs a GitHub Actions pipeline:
 
 ```
-typecheck ─► build static site ─► verify output ─► deploy to Cloudflare Pages ─► azizapps.com
+generate images ─► typecheck ─► build static site ─► verify output ─► deploy to Cloudflare Pages ─► azizapps.com
 ```
 
 Pull requests get their own preview deployment.
@@ -91,6 +95,7 @@ Pull requests get their own preview deployment.
 ## Contact
 
 - **Email:** [azix.codes@gmail.com](mailto:azix.codes@gmail.com)
+- **Contact form:** [azizapps.com/contact](https://azizapps.com/contact)
 - **LinkedIn:** [in/azixkhan](https://www.linkedin.com/in/azixkhan)
 - **GitHub:** [@azix-khan](https://github.com/azix-khan)
 - **Fiverr:** [azix_khan](https://www.fiverr.com/azix_khan)
